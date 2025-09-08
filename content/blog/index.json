@@ -1,0 +1,142 @@
+{
+  "posts": [
+    {
+      "id": "getting-started",
+      "title": "开始使用新的内容管理系统",
+      "slug": "getting-started",
+      "description": "了解如何使用重构后的内容管理系统，包括Markdown处理、图片管理和搜索功能。",
+      "author": "JDC Team",
+      "date": "2024-01-15",
+      "category": "教程",
+      "tags": ["入门", "教程", "内容管理"],
+      "featured": true,
+      "coverImage": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800&auto=format&fit=crop",
+      "readingTime": 5,
+      "excerpt": "欢迎使用我们全新重构的内容管理系统！这个系统采用了现代化的架构设计，提供了更好的性能和用户体验。",
+      "filePath": "content/blog/getting-started.md"
+    },
+    {
+      "id": "image-processing-guide",
+      "title": "图像处理组件使用指南",
+      "slug": "image-processing-guide",
+      "description": "详细介绍如何使用我们的图像处理组件，包括滤镜效果、图像调整和特效处理。",
+      "author": "JDC Team",
+      "date": "2024-01-14",
+      "category": "技术",
+      "tags": ["图像处理", "组件", "滤镜", "特效"],
+      "featured": false,
+      "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop",
+      "readingTime": 8,
+      "excerpt": "我们的平台提供了丰富的图像处理组件，让您能够轻松地对图片进行各种处理和优化。本指南将详细介绍每个组件的功能和使用方法。",
+      "filePath": "content/blog/image-processing-guide.md"
+    },
+    {
+      "id": "markdown-test",
+      "title": "Markdown格式测试文章",
+      "slug": "markdown-test",
+      "description": "测试各种Markdown元素的渲染效果，包括代码高亮、图片、视频、表格等。",
+      "author": "测试用户",
+      "date": "2024-01-15",
+      "category": "测试",
+      "tags": ["markdown", "测试", "格式化"],
+      "featured": false,
+      "coverImage": "https://trae-api-sg.mchost.guru/api/ide/v1/text_to_image?prompt=markdown%20document%20with%20code%20syntax%20highlighting%20colorful%20modern%20interface&image_size=landscape_16_9",
+      "readingTime": 5,
+      "excerpt": "测试各种Markdown元素的渲染效果，包括代码高亮、图片、视频、表格等格式化内容。",
+      "filePath": "content/blog/posts/markdown-test.md"
+    }
+  ],
+  "totalPosts": 3,
+  "categories": [
+    {
+      "id": "tutorial",
+      "name": "教程",
+      "description": "学习指南和教程文章",
+      "slug": "tutorial",
+      "count": 1
+    },
+    {
+      "id": "tech",
+      "name": "技术",
+      "description": "技术分享和深度解析",
+      "slug": "tech",
+      "count": 1
+    },
+    {
+      "id": "news",
+      "name": "资讯",
+      "description": "行业动态和产品更新",
+      "slug": "news",
+      "count": 0
+    },
+    {
+      "id": "test",
+      "name": "测试",
+      "description": "测试文章和示例内容",
+      "slug": "test",
+      "count": 1
+    }
+  ],
+  "tags": [
+    {
+      "id": "getting-started",
+      "name": "入门",
+      "count": 1
+    },
+    {
+      "id": "tutorial",
+      "name": "教程",
+      "count": 1
+    },
+    {
+      "id": "content-management",
+      "name": "内容管理",
+      "count": 1
+    },
+    {
+      "id": "image-processing",
+      "name": "图像处理",
+      "count": 1
+    },
+    {
+      "id": "components",
+      "name": "组件",
+      "count": 1
+    },
+    {
+      "id": "filters",
+      "name": "滤镜",
+      "count": 1
+    },
+    {
+      "id": "effects",
+      "name": "特效",
+      "count": 1
+    },
+    {
+      "id": "markdown",
+      "name": "markdown",
+      "count": 1
+    },
+    {
+      "id": "test",
+      "name": "测试",
+      "count": 1
+    },
+    {
+      "id": "formatting",
+      "name": "格式化",
+      "count": 1
+    }
+  ],
+  "lastUpdated": "2024-01-15T10:00:00Z",
+  "config": {
+    "postsPerPage": 10,
+    "excerptLength": 160,
+    "enableComments": false,
+    "enableSearch": true,
+    "enableRSS": true,
+    "defaultAuthor": "技术团队",
+    "defaultCoverImage": "/images/blog/default-cover.jpg"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "technology",
+      "name": "技术分享",
+      "description": "分享最新的技术趋势、开发经验和技术解决方案",
+      "slug": "technology",
+      "color": "#3B82F6",
+      "icon": "Code",
+      "featured": true,
+      "order": 1,
+      "seo": {
+        "title": "技术分享 - JDC路线图",
+        "description": "探索最新技术趋势，分享开发经验和解决方案",
+        "keywords": ["技术", "开发", "编程", "前端", "后端"]
+      }
+    },
+    {
+      "id": "design",
+      "name": "设计思考",
+      "description": "UI/UX设计理念、设计系统和用户体验分享",
+      "slug": "design",
+      "color": "#8B5CF6",
+      "icon": "Palette",
+      "featured": true,
+      "order": 2,
+      "seo": {
+        "title": "设计思考 - JDC路线图",
+        "description": "分享UI/UX设计理念和用户体验最佳实践",
+        "keywords": ["设计", "UI", "UX", "用户体验", "界面设计"]
+      }
+    },
+    {
+      "id": "product",
+      "name": "产品洞察",
+      "description": "产品策略、用户研究和市场分析",
+      "slug": "product",
+      "color": "#10B981",
+      "icon": "Target",
+      "featured": true,
+      "order": 3,
+      "seo": {
+        "title": "产品洞察 - JDC路线图",
+        "description": "深入产品策略思考和用户需求分析",
+        "keywords": ["产品", "策略", "用户研究", "市场分析"]
+      }
+    },
+    {
+      "id": "career",
+      "name": "职业发展",
+      "description": "职业规划、技能提升和行业趋势",
+      "slug": "career",
+      "color": "#F59E0B",
+      "icon": "TrendingUp",
+      "featured": false,
+      "order": 4,
+      "seo": {
+        "title": "职业发展 - JDC路线图",
+        "description": "职业规划指导和技能提升建议",
+        "keywords": ["职业", "发展", "规划", "技能", "成长"]
+      }
+    },
+    {
+      "id": "tools",
+      "name": "工具推荐",
+      "description": "开发工具、设计软件和效率工具分享",
+      "slug": "tools",
+      "color": "#EF4444",
+      "icon": "Wrench",
+      "featured": false,
+      "order": 5,
+      "seo": {
+        "title": "工具推荐 - JDC路线图",
+        "description": "精选开发和设计工具，提升工作效率",
+        "keywords": ["工具", "软件", "效率", "开发工具", "设计工具"]
+      }
+    },
+    {
+      "id": "tutorial",
+      "name": "教程指南",
+      "description": "详细的技术教程和实践指南",
+      "slug": "tutorial",
+      "color": "#06B6D4",
+      "icon": "BookOpen",
+      "featured": false,
+      "order": 6,
+      "seo": {
+        "title": "教程指南 - JDC路线图",
+        "description": "详细的技术教程和实践操作指南",
+        "keywords": ["教程", "指南", "学习", "实践", "操作"]
+      }
+    }
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-01T00:00:00.000Z",
+    "totalCategories": 6,
+    "featuredCategories": 3
+  }
+}

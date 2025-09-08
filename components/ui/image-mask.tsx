@@ -1,12 +1,18 @@
 'use client';
 import React from 'react';
 import { useRouter } from 'next/navigation';
+import { galleryData, getGalleryIds, type GalleryData } from '@/data/gallery';
 
 type ComponentProps = React.HTMLAttributes<HTMLDivElement>;
 
 const Component = React.forwardRef<HTMLDivElement, ComponentProps>(
   ({ className, ...props }, ref) => {
     const router = useRouter();
+    const galleryIds = getGalleryIds();
+    const clipPatterns = [
+      'clip-pattern', 'clip-pattern1', 'clip-pattern2', 'clip-pattern3',
+      'clip-pattern4', 'clip-pattern5', 'clip-pattern6', 'clip-pattern7', 'clip-pattern8'
+    ];
 
     const handleImageClick = (imageId: string) => {
       router.push(`/gallery/${imageId}`);
@@ -79,106 +85,40 @@ const Component = React.forwardRef<HTMLDivElement, ComponentProps>(
         </defs>
       </svg>
 
-      <section className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2 sm:gap-3 lg:gap-4 dark:bg-black bg-white border rounded-lg p-2 sm:p-3'>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-1')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1498019559366-a1cbd07b5160?q=80&w=2058&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern1)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-2')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718603630685-d2605d5190e8?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full   align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern2)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-3')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718795903419-2bc5bba08d2f?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full  align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern3)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-4')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718524767487-7f98d4e5eeeb?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300 aspect-[4/5] min-h-full  align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern4)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-5')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1555212697-194d092e3b8f?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full   align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern5)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-6')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1572025442646-866d16c84a54?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300 aspect-[4/5] min-h-full  align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern6)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-7')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718838541476-d04e71caa347?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full  align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern7)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-8')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718633739487-6efee8ac466d?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full   align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
-        <figure 
-          style={{ clipPath: 'url(#clip-pattern8)' }}
-          className='cursor-pointer'
-          onClick={() => handleImageClick('nature-9')}
-        >
-          <img
-            src='https://images.unsplash.com/photo-1718601980986-0ce75101d52d?w=500&auto=format&fit=crop'
-            alt=''
-            className='transition-all duration-300  aspect-[4/5] min-h-full   align-bottom object-cover  hover:scale-110 w-full'
-          />
-        </figure>
+      <section className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 dark:bg-black bg-white border rounded-lg p-4 sm:p-6 lg:p-8'>
+        {galleryIds.slice(0, 9).map((imageId, index) => {
+          const imageData = galleryData[imageId];
+          const clipPattern = clipPatterns[index % clipPatterns.length];
+          
+          return (
+            <div key={imageId} className='relative group mb-4 sm:mb-6 lg:mb-8'>
+              <figure 
+                style={{ clipPath: `url(#${clipPattern})` }}
+                className='cursor-pointer relative'
+                onClick={() => handleImageClick(imageId)}
+              >
+                <img
+                  src={imageData.imageUrl}
+                  alt={imageData.title}
+                  title={imageData.title}
+                  className='transition-all duration-300 aspect-[4/5] min-h-full align-bottom object-cover hover:scale-110 w-full'
+                />
+                {/* 标题覆盖层 */}
+                <div className='absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3'>
+                  <h3 className='text-white text-sm font-medium leading-tight'>
+                    {imageData.title}
+                  </h3>
+                </div>
+              </figure>
+              {/* 底部标题 */}
+              <div className='mt-2 px-1 text-center font-bold'>
+                <h4 className='text-l text-gray-600 dark:text-gray-400 font-medium truncate'>
+                  {imageData.title}
+                </h4>
+              </div>
+            </div>
+          );
+        })}
       </section>
 
       <section className=''>

@@ -1,0 +1,81 @@
+{
+  "mainNavigation": [
+    {
+      "id": "home",
+      "label": "首页",
+      "href": "/",
+      "icon": "home"
+    },
+    {
+      "id": "components",
+      "label": "工作流",
+      "href": "/#components",
+      "icon": "layers"
+    },
+    {
+      "id": "gallery",
+      "label": "效果案例",
+      "href": "/#gallery",
+      "icon": "image"
+    },
+    {
+      "id": "blog",
+      "label": "演示案例",
+      "href": "/blog",
+      "icon": "book-open"
+    }
+  ],
+  "footerNavigation": [
+    {
+      "title": "产品",
+      "links": [
+        {
+          "label": "工作流",
+          "href": "/#components"
+        },
+        {
+          "label": "效果案例",
+          "href": "/#gallery"
+        },
+        {
+          "label": "演示案例",
+          "href": "/blog"
+        }
+      ]
+    },
+    {
+      "title": "资源",
+      "links": [
+        {
+          "label": "技术文档",
+          "href": "/docs"
+        },
+        {
+          "label": "API参考",
+          "href": "/api"
+        },
+        {
+          "label": "示例代码",
+          "href": "/examples"
+        }
+      ]
+    },
+    {
+      "title": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/jdc-team"
+        },
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/jdc_team"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/company/jdc"
+        }
+      ]
+    }
+  ]
+}

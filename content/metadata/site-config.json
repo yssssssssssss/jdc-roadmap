@@ -1,0 +1,34 @@
+{
+  "name": "JDC Roadmap",
+  "description": "现代化的图像处理展示平台，集成了组件演示、效果案例展示和技术博客功能",
+  "url": "https://jdc-roadmap.vercel.app",
+  "logo": "/images/logo.png",
+  "favicon": "/favicon.ico",
+  "author": {
+    "name": "JDC Team",
+    "email": "team@jdc.com",
+    "url": "https://jdc.com"
+  },
+  "social": {
+    "twitter": "@jdc_team",
+    "github": "https://github.com/jdc-team",
+    "linkedin": "https://linkedin.com/company/jdc"
+  },
+  "seo": {
+    "defaultTitle": "JDC Roadmap - 图像处理展示平台",
+    "titleTemplate": "%s | JDC Roadmap",
+    "defaultDescription": "探索现代图像处理技术，体验各种滤镜效果，学习前端开发技巧。JDC Roadmap为您提供完整的图像处理解决方案和技术分享。",
+    "keywords": [
+      "图像处理",
+      "滤镜效果",
+      "前端开发",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Canvas",
+      "WebGL",
+      "技术博客",
+      "教程"
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "tags": [
+    {
+      "id": "react",
+      "name": "React",
+      "description": "React框架相关技术和最佳实践",
+      "slug": "react",
+      "color": "#61DAFB",
+      "category": "technology",
+      "featured": true,
+      "popularity": 95,
+      "relatedTags": ["javascript", "frontend", "hooks", "nextjs"]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "description": "Next.js全栈框架开发技巧",
+      "slug": "nextjs",
+      "color": "#000000",
+      "category": "technology",
+      "featured": true,
+      "popularity": 88,
+      "relatedTags": ["react", "ssr", "fullstack", "vercel"]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "description": "TypeScript类型系统和开发实践",
+      "slug": "typescript",
+      "color": "#3178C6",
+      "category": "technology",
+      "featured": true,
+      "popularity": 92,
+      "relatedTags": ["javascript", "types", "development"]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "description": "JavaScript语言特性和编程技巧",
+      "slug": "javascript",
+      "color": "#F7DF1E",
+      "category": "technology",
+      "featured": true,
+      "popularity": 98,
+      "relatedTags": ["es6", "frontend", "nodejs", "web"]
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "description": "CSS样式设计和布局技巧",
+      "slug": "css",
+      "color": "#1572B6",
+      "category": "design",
+      "featured": true,
+      "popularity": 85,
+      "relatedTags": ["styling", "layout", "responsive", "animation"]
+    },
+    {
+      "id": "tailwindcss",
+      "name": "Tailwind CSS",
+      "description": "Tailwind CSS实用工具类框架",
+      "slug": "tailwindcss",
+      "color": "#06B6D4",
+      "category": "design",
+      "featured": true,
+      "popularity": 78,
+      "relatedTags": ["css", "utility", "responsive", "design"]
+    },
+    {
+      "id": "ui-design",
+      "name": "UI设计",
+      "description": "用户界面设计原则和实践",
+      "slug": "ui-design",
+      "color": "#8B5CF6",
+      "category": "design",
+      "featured": true,
+      "popularity": 72,
+      "relatedTags": ["design", "interface", "visual", "figma"]
+    },
+    {
+      "id": "ux",
+      "name": "用户体验",
+      "description": "用户体验设计和优化策略",
+      "slug": "ux",
+      "color": "#10B981",
+      "category": "design",
+      "featured": true,
+      "popularity": 68,
+      "relatedTags": ["design", "usability", "research", "testing"]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "description": "Node.js后端开发技术",
+      "slug": "nodejs",
+      "color": "#339933",
+      "category": "technology",
+      "featured": false,
+      "popularity": 82,
+      "relatedTags": ["javascript", "backend", "api", "server"]
+    },
+    {
+      "id": "api",
+      "name": "API",
+      "description": "API设计和开发最佳实践",
+      "slug": "api",
+      "color": "#FF6B6B",
+      "category": "technology",
+      "featured": false,
+      "popularity": 75,
+      "relatedTags": ["rest", "graphql", "backend", "integration"]
+    },
+    {
+      "id": "database",
+      "name": "数据库",
+      "description": "数据库设计和优化技巧",
+      "slug": "database",
+      "color": "#4ECDC4",
+      "category": "technology",
+      "featured": false,
+      "popularity": 70,
+      "relatedTags": ["sql", "nosql", "optimization", "design"]
+    },
+    {
+      "id": "performance",
+      "name": "性能优化",
+      "description": "Web性能优化技术和策略",
+      "slug": "performance",
+      "color": "#FF9F43",
+      "category": "technology",
+      "featured": false,
+      "popularity": 65,
+      "relatedTags": ["optimization", "speed", "loading", "metrics"]
+    },
+    {
+      "id": "testing",
+      "name": "测试",
+      "description": "软件测试方法和工具",
+      "slug": "testing",
+      "color": "#A55EEA",
+      "category": "technology",
+      "featured": false,
+      "popularity": 58,
+      "relatedTags": ["unit-test", "e2e", "quality", "automation"]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "开发运维和部署自动化",
+      "slug": "devops",
+      "color": "#2D3748",
+      "category": "technology",
+      "featured": false,
+      "popularity": 62,
+      "relatedTags": ["deployment", "ci-cd", "docker", "automation"]
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "description": "Figma设计工具使用技巧",
+      "slug": "figma",
+      "color": "#F24E1E",
+      "category": "tools",
+      "featured": false,
+      "popularity": 55,
+      "relatedTags": ["design", "prototyping", "collaboration", "ui"]
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "description": "VS Code编辑器配置和插件",
+      "slug": "vscode",
+      "color": "#007ACC",
+      "category": "tools",
+      "featured": false,
+      "popularity": 90,
+      "relatedTags": ["editor", "productivity", "extensions", "development"]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Git版本控制系统使用技巧",
+      "slug": "git",
+      "color": "#F05032",
+      "category": "tools",
+      "featured": false,
+      "popularity": 95,
+      "relatedTags": ["version-control", "collaboration", "workflow", "github"]
+    },
+    {
+      "id": "productivity",
+      "name": "效率提升",
+      "description": "工作效率和时间管理技巧",
+      "slug": "productivity",
+      "color": "#F59E0B",
+      "category": "career",
+      "featured": false,
+      "popularity": 48,
+      "relatedTags": ["workflow", "time-management", "tools", "habits"]
+    },
+    {
+      "id": "career-growth",
+      "name": "职业成长",
+      "description": "职业发展和技能提升建议",
+      "slug": "career-growth",
+      "color": "#10B981",
+      "category": "career",
+      "featured": false,
+      "popularity": 42,
+      "relatedTags": ["development", "skills", "learning", "advancement"]
+    },
+    {
+      "id": "tutorial",
+      "name": "教程",
+      "description": "详细的技术教程和指南",
+      "slug": "tutorial",
+      "color": "#06B6D4",
+      "category": "tutorial",
+      "featured": false,
+      "popularity": 80,
+      "relatedTags": ["guide", "learning", "step-by-step", "beginner"]
+    },
+    {
+      "id": "best-practices",
+      "name": "最佳实践",
+      "description": "行业最佳实践和经验分享",
+      "slug": "best-practices",
+      "color": "#8B5CF6",
+      "category": "technology",
+      "featured": false,
+      "popularity": 72,
+      "relatedTags": ["patterns", "standards", "quality", "experience"]
+    },
+    {
+      "id": "open-source",
+      "name": "开源项目",
+      "description": "开源项目分享和贡献指南",
+      "slug": "open-source",
+      "color": "#2D3748",
+      "category": "technology",
+      "featured": false,
+      "popularity": 38,
+      "relatedTags": ["github", "contribution", "community", "collaboration"]
+    }
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-01T00:00:00.000Z",
+    "totalTags": 22,
+    "featuredTags": 8,
+    "categories": {
+      "technology": 12,
+      "design": 4,
+      "tools": 3,
+      "career": 2,
+      "tutorial": 1
+    }
+  }
+}

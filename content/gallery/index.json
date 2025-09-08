@@ -1,0 +1,118 @@
+{
+  "images": [
+    {
+      "id": "nature-1",
+      "title": "自然风光 - 山川湖泊",
+      "description": "这是一张展现大自然壮美景色的照片，山川湖泊在阳光下显得格外迷人。",
+      "imageUrl": "https://images.unsplash.com/photo-1498019559366-a1cbd07b5160?q=80&w=2058&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["山川", "湖泊", "自然"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-2",
+      "title": "自然风光 - 森林秘境",
+      "description": "深邃的森林中隐藏着无数的秘密，每一片叶子都诉说着生命的故事。",
+      "imageUrl": "https://images.unsplash.com/photo-1718603630685-d2605d5190e8?w=500&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["森林", "秘境", "自然"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-3",
+      "title": "自然风光 - 海岸线",
+      "description": "波涛汹涌的海岸线，展现了大海的磅礴气势和无穷魅力。",
+      "imageUrl": "https://images.unsplash.com/photo-1718795903419-2bc5bba08d2f?w=500&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["海岸", "海洋", "自然"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-4",
+      "title": "自然风光 - 田园风光",
+      "description": "宁静的田园风光，让人感受到乡村生活的美好与宁静。",
+      "imageUrl": "https://images.unsplash.com/photo-1718524767487-7f98d4e5eeeb?w=500&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["田园", "乡村", "宁静"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-5",
+      "title": "自然风光 - 城市建筑",
+      "description": "现代城市建筑与自然环境的完美融合，展现了人与自然的和谐共处。",
+      "imageUrl": "https://images.unsplash.com/photo-1555212697-194d092e3b8f?w=500&auto=format&fit=crop",
+      "category": "城市建筑",
+      "tags": ["城市", "建筑", "现代"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-6",
+      "title": "自然风光 - 花卉特写",
+      "description": "精美的花卉特写，展现了大自然细腻的美感和生命力。",
+      "imageUrl": "https://images.unsplash.com/photo-1572025442646-866d16c84a54?w=500&auto=format&fit=crop",
+      "category": "花卉植物",
+      "tags": ["花卉", "特写", "植物"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-7",
+      "title": "自然风光 - 日落时分",
+      "description": "夕阳西下的美丽时刻，天空被染成了金黄色，美不胜收。",
+      "imageUrl": "https://images.unsplash.com/photo-1718838541476-d04e71caa347?w=500&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["日落", "夕阳", "金黄"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-8",
+      "title": "自然风光 - 湖光山色",
+      "description": "清澈的湖水倒映着远山，构成了一幅完美的自然画卷。",
+      "imageUrl": "https://images.unsplash.com/photo-1718633739487-6efee8ac466d?w=500&auto=format&fit=crop",
+      "category": "自然风光",
+      "tags": ["湖泊", "山色", "倒影"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "nature-9",
+      "title": "自然风光 - 星空夜景",
+      "description": "璀璨的星空下，大地显得格外宁静，让人感受到宇宙的浩瀚。",
+      "imageUrl": "https://images.unsplash.com/photo-1718601980986-0ce75101d52d?w=500&auto=format&fit=crop",
+      "category": "夜景星空",
+      "tags": ["星空", "夜景", "宇宙"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    }
+  ],
+  "totalImages": 9,
+  "collections": [
+    {
+      "id": "nature-collection",
+      "name": "自然风光精选",
+      "description": "精选的自然风光摄影作品",
+      "coverImage": "https://images.unsplash.com/photo-1498019559366-a1cbd07b5160?q=80&w=2058&auto=format&fit=crop",
+      "imageIds": ["nature-1", "nature-2", "nature-3", "nature-4", "nature-7", "nature-8"],
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    }
+  ],
+  "lastUpdated": "2024-01-15T10:00:00Z",
+  "config": {
+    "enableLightbox": true,
+    "enableDownload": false,
+    "enableExifData": true,
+    "thumbnailSize": {
+      "width": 300,
+      "height": 200
+    },
+    "supportedFormats": ["jpg", "jpeg", "png", "webp"],
+    "maxFileSize": 10485760
+  }
+}

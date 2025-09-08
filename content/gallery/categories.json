@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "id": "nature",
+      "name": "自然风光",
+      "description": "展现大自然壮美景色的摄影作品",
+      "slug": "nature",
+      "coverImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&auto=format&fit=crop",
+      "count": 6
+    },
+    {
+      "id": "architecture",
+      "name": "建筑摄影",
+      "description": "记录建筑之美的专业摄影作品",
+      "slug": "architecture",
+      "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&auto=format&fit=crop",
+      "count": 1
+    },
+    {
+      "id": "portrait",
+      "name": "人像摄影",
+      "description": "人物肖像、生活写真等人像作品",
+      "slug": "portrait",
+      "coverImage": "/images/gallery/portrait-cover.jpg",
+      "count": 0
+    },
+    {
+      "id": "street",
+      "name": "街头摄影",
+      "description": "城市街景、生活瞬间等街头摄影",
+      "slug": "street",
+      "coverImage": "/images/gallery/street-cover.jpg",
+      "count": 0
+    },
+    {
+      "id": "abstract",
+      "name": "抽象艺术",
+      "description": "富有创意和想象力的抽象艺术作品",
+      "slug": "abstract",
+      "coverImage": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=500&auto=format&fit=crop",
+      "count": 0
+    },
+    {
+      "id": "plants",
+      "name": "花卉植物",
+      "description": "精美的花卉和植物摄影作品",
+      "slug": "plants",
+      "coverImage": "https://images.unsplash.com/photo-1572025442646-866d16c84a54?w=500&auto=format&fit=crop",
+      "count": 1
+    },
+    {
+      "id": "cityscape",
+      "name": "城市建筑",
+      "description": "现代城市建筑与环境的摄影作品",
+      "slug": "cityscape",
+      "coverImage": "https://images.unsplash.com/photo-1555212697-194d092e3b8f?w=500&auto=format&fit=crop",
+      "count": 1
+    },
+    {
+      "id": "nightsky",
+      "name": "夜景星空",
+      "description": "璀璨星空和夜景摄影作品",
+      "slug": "nightsky",
+      "coverImage": "https://images.unsplash.com/photo-1718601980986-0ce75101d52d?w=500&auto=format&fit=crop",
+      "count": 1
+    }
+  ]
+}

@@ -8,37 +8,37 @@ export interface GalleryData {
 
 export const galleryData: Record<string, GalleryData> = {
   'nature-1': {
-    title: '自然风光 - 山川湖泊',
+    title: 'video转换成gif图片',
     description: '这是一张展现大自然壮美景色的照片，山川湖泊在阳光下显得格外迷人。',
-    imageUrl: 'https://images.unsplash.com/photo-1498019559366-a1cbd07b5160?q=80&w=2058&auto=format&fit=crop',
+    imageUrl: 'https://tc.z.wiki/autoupload/f/P9fMWrEzi18lXM6qMBFMfSfNcKcqEnRmcljopnyJoMs/20250908/2yNH/450X600/%E7%BB%84_3.png/webp',
     category: '自然风光'
   },
   'nature-2': {
-    title: '自然风光 - 森林秘境',
+    title: '一键生成3D模型',
     description: '深邃的森林中隐藏着无数的秘密，每一片叶子都诉说着生命的故事。',
-    imageUrl: 'https://images.unsplash.com/photo-1718603630685-d2605d5190e8?w=500&auto=format&fit=crop',
+    imageUrl: 'https://tc.z.wiki/autoupload/f/P9fMWrEzi18lXM6qMBFMfSfNcKcqEnRmcljopnyJoMs/20250908/jqBT/823X600/image_31.png/webp',
     category: '自然风光'
   },
   'nature-3': {
-    title: '自然风光 - 海岸线',
+    title: '图片一键转吧唧',
     description: '波涛汹涌的海岸线，展现了大海的磅礴气势和无穷魅力。',
-    imageUrl: 'https://images.unsplash.com/photo-1718795903419-2bc5bba08d2f?w=500&auto=format&fit=crop',
+    imageUrl: 'https://tc-new.z.wiki/autoupload/f/P9fMWrEzi18lXM6qMBFMfSfNcKcqEnRmcljopnyJoMs/20250908/GI4i/540X600/image_30.png/webp',
     category: '自然风光'
   },
   'nature-4': {
-    title: '自然风光 - 田园风光',
+    title: 'png转动态帧',
     description: '宁静的田园风光，让人感受到乡村生活的美好与宁静。',
-    imageUrl: 'https://images.unsplash.com/photo-1718524767487-7f98d4e5eeeb?w=500&auto=format&fit=crop',
+    imageUrl: 'https://tc.z.wiki/autoupload/f/P9fMWrEzi18lXM6qMBFMfSfNcKcqEnRmcljopnyJoMs/20250908/23nB/450X600/%E7%BB%84_2_%282%29.png/webp',
     category: '自然风光'
   },
   'nature-5': {
-    title: '自然风光 - 城市建筑',
+    title: '家具一键3D建模',
     description: '现代城市建筑与自然环境的完美融合，展现了人与自然的和谐共处。',
     imageUrl: 'https://images.unsplash.com/photo-1555212697-194d092e3b8f?w=500&auto=format&fit=crop',
     category: '城市建筑'
   },
   'nature-6': {
-    title: '自然风光 - 花卉特写',
+    title: '单图生成家装方案',
     description: '精美的花卉特写，展现了大自然细腻的美感和生命力。',
     imageUrl: 'https://images.unsplash.com/photo-1572025442646-866d16c84a54?w=500&auto=format&fit=crop',
     category: '花卉植物'
